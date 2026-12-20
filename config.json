@@ -1,0 +1,12 @@
+{
+  "site_name": "StackPick",
+  "site_tagline": "Side-by-side software, AI, and developer tool comparisons.",
+  "base_url": "https://stackpick.pages.dev",
+  "pages_per_run": 5,
+  "adsense_client": "",
+  "adsense_slot": "",
+  "affiliate_links": {
+    "default_cta_text": "Try Official Tool",
+    "overrides": {}
+  }
+}
