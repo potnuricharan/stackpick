@@ -177,6 +177,12 @@ def build() -> None:
         shutil.rmtree(DIST_DIR)
     DIST_DIR.mkdir(parents=True, exist_ok=True)
 
+    static_dir = ROOT / "static"
+    if static_dir.exists():
+        for item in static_dir.iterdir():
+            if item.is_file():
+                shutil.copy2(item, DIST_DIR / item.name)
+
     (DIST_DIR / "index.html").write_text(render_index(pages, cfg), encoding="utf-8")
 
     urls = [f"{base}/"]
