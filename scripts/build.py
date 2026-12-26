@@ -64,6 +64,7 @@ def layout(title: str, desc: str, canonical: str, body: str, cfg: dict, schema_j
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="google-site-verification" content="qVXeQuK9S4n-mczRjZy0u30jHop0TgBypMkqwF0fmeI">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
   <link rel="canonical" href="{esc(canonical)}">
