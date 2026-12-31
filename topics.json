@@ -1,40 +1,5 @@
 [
   {
-    "slug": "cursor-vs-windsurf",
-    "title": "Cursor vs Windsurf",
-    "category": "AI Coding",
-    "a": "Cursor",
-    "b": "Windsurf"
-  },
-  {
-    "slug": "supabase-vs-firebase",
-    "title": "Supabase vs Firebase",
-    "category": "Databases",
-    "a": "Supabase",
-    "b": "Firebase"
-  },
-  {
-    "slug": "cloudflare-pages-vs-vercel",
-    "title": "Cloudflare Pages vs Vercel",
-    "category": "Hosting",
-    "a": "Cloudflare Pages",
-    "b": "Vercel"
-  },
-  {
-    "slug": "n8n-vs-make",
-    "title": "n8n vs Make",
-    "category": "Automation",
-    "a": "n8n",
-    "b": "Make"
-  },
-  {
-    "slug": "groq-vs-openrouter",
-    "title": "Groq vs OpenRouter",
-    "category": "AI APIs",
-    "a": "Groq",
-    "b": "OpenRouter"
-  },
-  {
     "slug": "ollama-vs-lm-studio",
     "title": "Ollama vs LM Studio",
     "category": "Local AI",
@@ -68,5 +33,40 @@
     "category": "Productivity",
     "a": "Obsidian",
     "b": "Notion"
+  },
+  {
+    "slug": "cursor-vs-windsurf",
+    "title": "Cursor vs Windsurf",
+    "category": "AI Coding",
+    "a": "Cursor",
+    "b": "Windsurf"
+  },
+  {
+    "slug": "supabase-vs-firebase",
+    "title": "Supabase vs Firebase",
+    "category": "Databases",
+    "a": "Supabase",
+    "b": "Firebase"
+  },
+  {
+    "slug": "cloudflare-pages-vs-vercel",
+    "title": "Cloudflare Pages vs Vercel",
+    "category": "Hosting",
+    "a": "Cloudflare Pages",
+    "b": "Vercel"
+  },
+  {
+    "slug": "n8n-vs-make",
+    "title": "n8n vs Make",
+    "category": "Automation",
+    "a": "n8n",
+    "b": "Make"
+  },
+  {
+    "slug": "groq-vs-openrouter",
+    "title": "Groq vs OpenRouter",
+    "category": "AI APIs",
+    "a": "Groq",
+    "b": "OpenRouter"
   }
 ]
